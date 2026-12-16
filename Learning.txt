@@ -1,0 +1,26 @@
+Date : 16/12/2007
+
+Node.js installation:
+-> Node.js download from site, https://nodejs.org/en
+->click downnload, LTS with NPM.
+->click windows installer (.msl).
+->start the set-up from downloaded file.
+
+Open VS-Code : command prompt in terminal type
+->check node version : node -version
+->check npm version : npm -version
+->start command : npm create vite@latest "name"
+
+select package "name"
+select framework "React"
+select variant "javascript"
+select linter "ESLint"
+select DevTools "No"
+select install with npm "Yes"
+
+Entry Point Of Project : "index.html"
+-> Change vite.config.js : plugins : [react()]
+                           server : {
+                            open : true
+                           }
+
