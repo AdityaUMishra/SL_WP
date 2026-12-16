@@ -24,3 +24,9 @@ Entry Point Of Project : "index.html"
                             open : true
                            }
 
+Git Learning : About Collaborator in Repo
+Inviting Collaborators : Eg. Person X
+-> Go to Repository settings
+-> click on Collaborators on Left Panel
+-> Click Add People and Search For Person X
+-> Lastly Invite the Person X
