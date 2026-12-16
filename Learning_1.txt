@@ -1,0 +1,19 @@
+LEARNING REGARGING FILES OF PROJECT :
+
+PUBLIC FOLDER :
+1. favicon.svg
+->
+2 .icons.svg 
+->
+
+SRC FOLDER :
+1. ASSESTS FOLDER :
+->
+2. App.css :
+->
+3. App.jsx :
+->
+4. index.css :
+->
+5. main.jsx :
+->
